@@ -1,55 +1,45 @@
-### Welcome to my GitHub page!
-QA automation Engineer / Software QA Engineer more 5 years
----
+<p align="center">
+  <img src="images/profile-banner.png" alt="Vitalii Velichko · Velichko Labs · QA Automation Engineer and Software QA Engineer with 5+ years of experience" width="100%">
+</p>
 
-### Check out my projects:
+<p align="center">
+  <a href="https://www.linkedin.com/in/vvvelichko/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/Vitalii088">Telegram</a>
+</p>
 
-+ [AT-Examples-Repository](https://github.com/silens088/AT-Examples-Repository)
-+ [Reqres_Api_Automation](https://github.com/silens088/Reqres_Api_Automation)
+## Featured project
 
-+ [Polka_UI_Junit_parameterized](https://github.com/silens088/Polka_UI_Junit_parameterized)
-+ [Demoqa_UI_PageObject](https://github.com/silens088/Automation_PracticeForm_Telegram_12)
-+ [Kupithai_UI_Automation](https://github.com/silens088/Kupithai_UI_Automation)
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3><a href="https://github.com/silens088/tempo-for-youtube">Tempo for YouTube</a></h3>
+      <p><strong>Google Chrome extension · Velichko Labs</strong></p>
+      <p>A compact browser extension for controlling the playback speed of YouTube videos.</p>
+      <ul>
+        <li>Slow down or speed up video from <strong>0.25× to 10×</strong>.</li>
+        <li>One-click fast-forward and fine adjustment in 0.05× steps.</li>
+        <li>English and Russian interface, with light and dark themes.</li>
+        <li>Local settings and minimal browser permissions.</li>
+      </ul>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Manifest V3</code></p>
+      <p><a href="https://github.com/silens088/tempo-for-youtube"><strong>View project and installation instructions →</strong></a></p>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/silens088/tempo-for-youtube">
+        <img src="images/tempo-preview.png" alt="Tempo for YouTube interface showing playback speed of 10×" width="282">
+      </a>
+    </td>
+  </tr>
+</table>
 
-+ [mobile_browserstack](https://github.com/silens088/mobile_browserstack_20)
+## QA automation & software quality
 
-+ [Quadratic-equation-calculator_Spring](https://github.com/silens088/Quadratic-equation-calculator_Spring)
+My QA automation work includes web UI and REST API testing, Page Object patterns, parameterized tests, mobile-browser testing, and automated test reporting.
 
-
-
-### Technology used:
-![Intelij_IDEA](images/icons/Intelij_IDEA.png)
-![Java](images/icons/Java.png)
-![Selenide](images/icons/Selenide.png)
-![Selenoid](images/icons/Selenoid.png)
-![Gradle](images/icons/Gradle.png)
-![JUnit5](images/icons/JUnit5.png)
-![Allure Report](images/icons/Allure_Report.png)
-![AllureTestOps](images/icons/AllureTestOps.png)
-![Github](images/icons/Github.png)
-![Jenkins](images/icons/Jenkins.png)
-![Rest-Assured](images/icons/Rest-Assured.png)
-![Telegram](images/icons/Telegram.png)
-![Jira](images/icons/Jira.png)
-![Lombok](images/icons/Lombok.png)
-
-### My card in GitHub  
-![Vitalii GitHub stats](https://github-readme-stats.vercel.app/api?username=silens088&show_icons=true&theme=radical)
-
-### Contacts
-[![Linkedin](images/LinkedIn_logo.png)](https://linkedin.com/in/vvvelichko) [![Telegram](images/Telegram1.png)](https://t.me/Vitalii088) [![Email](images/Gmail_Icon.png)](mailto:silens088@gmail.com) 
-
-<!--
-**silens088/silens088** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Technologies and tools |
+| --- | --- |
+| UI & mobile-browser testing | Java, Selenide, Selenoid, JUnit 5, BrowserStack |
+| API testing | REST Assured |
+| Build, CI & reporting | Gradle, Jenkins, Allure Report, Allure TestOps |
+| Development & collaboration | IntelliJ IDEA, GitHub, Jira, Lombok, Telegram |
